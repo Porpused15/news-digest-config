@@ -10,7 +10,7 @@
       "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/"
     ],
     "National Post": [
-      "https://news.google.com/rss/search?q=site%3Anationalpost.com%20when%3A1d&hl=en-CA&gl=CA&ceid=CA:en"
+      "https://nationalpost.com/news-sitemap.xml"
     ],
     "CBC News": [
       "https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -43,21 +43,19 @@
       "https://ottawacitizen.com/feed"
     ],
     "Hamilton Spectator": [
-      "https://www.thespec.com/search/?f=rss&t=article&c=news*&l=100&s=start_time&sd=desc"
+      "https://www.thespec.com/tncms/sitemap/editorial.xml#path=/news/,-/news/canada/,-/news/world/"
     ],
     "London Free Press": [
-      "https://news.google.com/rss/search?q=site%3Alfpress.com%20when%3A1d&hl=en-CA&gl=CA&ceid=CA:en"
+      "https://lfpress.com/news-sitemap.xml"
     ],
     "Waterloo Region Record": [
-      "https://www.therecord.com/search/?f=rss&t=article&c=news*&l=100&s=start_time&sd=desc"
+      "https://www.therecord.com/tncms/sitemap/editorial.xml#path=/news/,-/news/canada/,-/news/world/"
     ],
     "Sudbury Star": [
-      "https://news.google.com/rss/search?q=site%3Athesudburystar.com%20when%3A1d&hl=en-CA&gl=CA&ceid=CA:en"
+      "https://www.thesudburystar.com/news-sitemap.xml"
     ],
     "Toronto Star": [
-      "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-      "https://www.thestar.com/search/?f=rss&t=article&c=news/canada*&l=50&s=start_time&sd=desc",
-      "https://www.thestar.com/search/?f=rss&t=article&c=news/gta*&l=50&s=start_time&sd=desc"
+      "https://www.thestar.com/tncms/sitemap/editorial.xml#path=/news/gta/,/politics/,/news/canada/,/news/ontario/"
     ],
     "CityNews": [
       "https://toronto.citynews.ca/feed/",
